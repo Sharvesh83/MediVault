@@ -1,0 +1,47 @@
+.medical-form {
+  width: 100%;
+  max-width: 500px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(44,62,80,0.06);
+  padding: 2rem 1.5rem;
+}
+
+.medical-form input,
+.medical-form textarea,
+.medical-form select {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  margin: 0.5rem 0 1.2rem 0;
+  border: 1px solid #e3e8ee;
+  border-radius: 8px;
+  background: #f7f9fb;
+  font-size: 1rem;
+  transition: border 0.2s;
+  outline: none;
+}
+
+.medical-form input:focus,
+.medical-form textarea:focus,
+.medical-form select:focus {
+  border: 1.5px solid #3498db;
+  background: #fff;
+}
+
+.medical-form button {
+  background: #3498db;
+  color: #fff;
+  border: none;
+  padding: 0.9rem 2.2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s;
+  margin-top: 0.5rem;
+}
+
+.medical-form button:hover {
+  background: #217dbb;
+}

@@ -1,0 +1,38 @@
+.navbar {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.04);
+  padding: 1.2rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar h2 {
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #3498db;
+  margin: 0;
+}
+
+.navbar div {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar a {
+  color: #23272f;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  transition: background 0.15s, color 0.15s;
+}
+
+.navbar a:hover {
+  background: #eaf4fb;
+  color: #3498db;
+}

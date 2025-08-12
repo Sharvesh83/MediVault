@@ -23,9 +23,9 @@ export default function AddRecord() {
   };
 
   return (
-    <div style={{ padding: '2rem' }}>
-      <h2>Add Medical Record</h2>
+    <div>
       <form onSubmit={handleSubmit}>
+        <h2 style={{ textAlign: 'center', marginBottom: '1.5rem' }}>Add Medical Record</h2>
         <input type="text" name="recoveryTime" placeholder="Recovery Time" onChange={handleChange} />
         <input type="text" name="treatment" placeholder="Treatment" onChange={handleChange} />
         <input type="text" name="doctor" placeholder="Doctor Name" onChange={handleChange} />

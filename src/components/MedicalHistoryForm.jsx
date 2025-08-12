@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "./Form.css";
+import "./MedicalHistoryForm.css";
 
 function MedicalHistoryForm() {
   const [formData, setFormData] = useState({
@@ -26,6 +26,7 @@ function MedicalHistoryForm() {
 
   return (
     <form onSubmit={handleSubmit} className="medical-form">
+      <h2 style={{ textAlign: 'center', marginBottom: '1.5rem' }}>Add Medical Record</h2>
       <input name="patientName" placeholder="Patient Name" onChange={handleChange} required />
       <input type="number" name="age" placeholder="Age" onChange={handleChange} required />
       <input name="recoveryTime" placeholder="Recovery Time" onChange={handleChange} />

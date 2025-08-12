@@ -2,11 +2,13 @@ import React from 'react';
 
 export default function Profile() {
   return (
-    <div style={{ padding: '2rem' }}>
-      <h2>User Profile</h2>
-      <p>Name: John Doe</p>
-      <p>Email: johndoe@example.com</p>
-      <p>Age: 28</p>
+    <div>
+      <div className="records">
+        <h2 style={{ textAlign: 'center', marginBottom: '1.5rem' }}>User Profile</h2>
+        <p><b>Name:</b> John Doe</p>
+        <p><b>Email:</b> johndoe@example.com</p>
+        <p><b>Age:</b> 28</p>
+      </div>
     </div>
   );
 }

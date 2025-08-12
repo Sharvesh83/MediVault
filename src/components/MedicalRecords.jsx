@@ -1,5 +1,5 @@
 import React from "react";
-import "./Records.css";
+import "./MedicalRecords.css";
 
 function MedicalRecords() {
   // For now, dummy records — replace with backend fetch later
@@ -10,7 +10,7 @@ function MedicalRecords() {
 
   return (
     <section className="records">
-      <h3>My Medical Records</h3>
+      <h3 style={{ textAlign: 'center', marginBottom: '1.5rem' }}>My Medical Records</h3>
       {records.map(record => (
         <div key={record.id} className="record-card">
           <h4>{record.patientName}</h4>

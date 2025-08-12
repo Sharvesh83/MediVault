@@ -1,53 +1,187 @@
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
-  background-color: #f5f7fa;
-  color: #333;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  background-color: #f7f9fb;
+  color: #23272f;
+  min-height: 100vh;
 }
 
-.navbar {
-  background-color: #2c3e50;
-  padding: 1rem;
+main {
+  max-width: 700px;
+  margin: 2rem auto 0 auto;
+  padding: 0 1rem;
+}
+
+@media (max-width: 800px) {
+  main {
+    max-width: 98vw;
+    padding: 1.2rem 0.5rem;
+  }
+}
+.navbar h2 {
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #3498db;
+  margin: 0;
+}
+
+.navbar div {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
+  gap: 1.5rem;
 }
 
 .navbar a {
-  color: white;
+  color: #23272f;
   text-decoration: none;
-  margin: 0 0.75rem;
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  transition: background 0.15s, color 0.15s;
 }
 
 .navbar a:hover {
-  text-decoration: underline;
+  background: #eaf4fb;
+  color: #3498db;
 }
 
 .hero {
   text-align: center;
-  padding: 3rem 1rem;
-  background-color: #3498db;
-  color: white;
+  padding: 5rem 1rem 3rem 1rem;
+  background: linear-gradient(120deg, #eaf4fb 0%, #f7f9fb 100%);
+  color: #23272f;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  letter-spacing: -1px;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  color: #5b6b7a;
+  margin-bottom: 0;
 }
 
 .features {
   display: flex;
-  justify-content: space-around;
-  padding: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 3rem 1rem;
+  background: #fff;
 }
 
 .feature-card {
-  background: white;
-  padding: 1rem;
+  background: #f7f9fb;
+  padding: 2rem 1.5rem;
+  border-radius: 14px;
+  width: 260px;
+  box-shadow: 0 2px 12px rgba(44,62,80,0.06);
+  text-align: center;
+  transition: box-shadow 0.2s;
+}
+
+.feature-card:hover {
+  box-shadow: 0 6px 24px rgba(44,62,80,0.10);
+}
+
+.feature-card h3 {
+  margin-top: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #3498db;
+}
+
+.feature-card p {
+  color: #5b6b7a;
+  font-size: 1rem;
+}
+
+main {
+  max-width: 700px;
+  margin: 2rem auto 0 auto;
+  padding: 0 1rem;
+}
+
+form, .records, .record-card, .medical-form {
+  width: 100%;
+  max-width: 500px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(44,62,80,0.06);
+  padding: 2rem 1.5rem;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  margin: 0.5rem 0 1.2rem 0;
+  border: 1px solid #e3e8ee;
   border-radius: 8px;
-  width: 250px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  background: #f7f9fb;
+  font-size: 1rem;
+  transition: border 0.2s;
+  outline: none;
+}
+
+input:focus, textarea:focus, select:focus {
+  border: 1.5px solid #3498db;
+  background: #fff;
+}
+
+button {
+  background: #3498db;
+  color: #fff;
+  border: none;
+  padding: 0.9rem 2.2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s;
+  margin-top: 0.5rem;
+}
+
+button:hover {
+  background: #217dbb;
+}
+
+.record-card {
+  background: #f7f9fb;
+  border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(44,62,80,0.04);
+  padding: 1.2rem 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.record-card h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+  color: #3498db;
 }
 
 footer {
   text-align: center;
-  padding: 1rem;
-  background-color: #2c3e50;
-  color: white;
-  margin-top: 2rem;
+  padding: 1.5rem 0 1rem 0;
+  background: #f7f9fb;
+  color: #8a99a8;
+  font-size: 0.98rem;
+  border-top: 1px solid #e3e8ee;
+  margin-top: 3rem;
+}
+
+@media (max-width: 800px) {
+  .features {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 2rem 0.5rem;
+  }
+  main, form, .records, .record-card, .medical-form {
+    max-width: 98vw;
+    padding: 1.2rem 0.5rem;
+  }
 }

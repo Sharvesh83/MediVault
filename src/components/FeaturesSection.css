@@ -1,0 +1,42 @@
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 3rem 1rem;
+  background: #fff;
+}
+
+.feature-card {
+  background: #f7f9fb;
+  padding: 2rem 1.5rem;
+  border-radius: 14px;
+  width: 260px;
+  box-shadow: 0 2px 12px rgba(44,62,80,0.06);
+  text-align: center;
+  transition: box-shadow 0.2s;
+}
+
+.feature-card:hover {
+  box-shadow: 0 6px 24px rgba(44,62,80,0.10);
+}
+
+.feature-card h3 {
+  margin-top: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #3498db;
+}
+
+.feature-card p {
+  color: #5b6b7a;
+  font-size: 1rem;
+}
+
+@media (max-width: 800px) {
+  .features {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 2rem 0.5rem;
+  }
+}

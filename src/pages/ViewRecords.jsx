@@ -7,15 +7,17 @@ export default function ViewRecords() {
   ];
 
   return (
-    <div style={{ padding: '2rem' }}>
-      <h2>Medical Records</h2>
-      <ul>
-        {dummyData.map(record => (
-          <li key={record.id}>
-            {record.date} - {record.treatment} by {record.doctor}
-          </li>
-        ))}
-      </ul>
+    <div>
+      <div className="records">
+        <h2 style={{ textAlign: 'center', marginBottom: '1.5rem' }}>Medical Records</h2>
+        <ul style={{ listStyle: 'none', padding: 0 }}>
+          {dummyData.map(record => (
+            <li key={record.id} className="record-card">
+              <span style={{ fontWeight: 500 }}>{record.date}</span> - {record.treatment} by <span style={{ color: '#3498db' }}>{record.doctor}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
     </div>
   );
 }
