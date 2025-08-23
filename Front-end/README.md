@@ -26,7 +26,7 @@ Backend: Node.js + Express.js
 
 Database: MongoDB
 
-Styling: CSS / Tailwind (optional for enhancements)
+Styling: CSS
 
 🎯 Expected Outcome
 
@@ -38,7 +38,7 @@ Easy record retrieval for doctors/hospitals, improving efficiency.
 
 🚀 Getting Started
 1. Clone the Repository
-git clone https://github.com/your-username/medivault.git
+git clone https://github.com/Sharvesh83/MediVault.git
 cd medivault
 
 2. Install Dependencies
