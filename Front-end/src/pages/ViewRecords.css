@@ -1,0 +1,83 @@
+.view-records-section {
+  width: 100vw;
+  min-height: calc(100vh - 120px);
+  background: #f7f9fb;
+  padding: 2rem 0;
+  margin: 0;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  transform: translate(-50%, 0);
+}
+
+.view-records-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.view-records-title {
+  text-align: center;
+  margin-bottom: 1.2rem;
+  font-size: 1.3rem;
+  color: #3498db;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.view-records-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.view-records-item {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 6px rgba(44,62,80,0.04);
+  padding: 1.2rem 1rem;
+  margin-bottom: 1.2rem;
+  font-size: 0.98rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.view-records-date {
+  font-weight: 600;
+  color: #23272f;
+  margin-bottom: 0.5rem;
+  font-size: 1.05rem;
+}
+
+.view-records-treatment {
+  flex: 1;
+}
+
+.view-records-doctor {
+  color: #3498db;
+  font-weight: 500;
+  margin-left: 12px;
+}
+
+.view-records-group {
+  margin-bottom: 0.5rem;
+}
+
+.view-records-subheading {
+  font-size: 1.02rem;
+  color: #3498db;
+  font-weight: 600;
+  margin: 0.5rem 0 0.2rem 0;
+  letter-spacing: -0.5px;
+}
+
+.view-records-group b {
+  font-weight: 500;
+}
+
+.view-records-group a {
+  color: #217dbb;
+  text-decoration: underline;
+  font-size: 0.97rem;
+}

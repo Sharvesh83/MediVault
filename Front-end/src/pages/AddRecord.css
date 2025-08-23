@@ -1,0 +1,159 @@
+.add-record-plus-container {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.add-record-plus-btn {
+  font-size: 2rem;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #3498db;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(44,62,80,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.add-record-form {
+  max-width: 480px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 8px rgba(44,62,80,0.05);
+  padding: 1.2rem 1rem;
+  font-size: 0.98rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.add-record-form input,
+.add-record-form textarea,
+.add-record-form select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.7rem 1rem;
+  margin: 0.2rem 0 0.7rem 0;
+  border: 1px solid #e3e8ee;
+  border-radius: 8px;
+  background: #f7f9fb;
+  font-size: 1rem;
+  transition: border 0.2s;
+  outline: none;
+  resize: vertical;
+}
+
+.add-record-form input:focus,
+.add-record-form textarea:focus,
+.add-record-form select:focus {
+  border: 1.5px solid #3498db;
+  background: #fff;
+}
+
+.add-record-title {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  color: #3498db;
+}
+
+.add-record-subheading {
+  font-size: 1.08rem;
+  color: #3498db;
+  font-weight: 600;
+  margin: 1.2rem 0 0.7rem 0;
+  letter-spacing: -0.5px;
+}
+
+.add-record-surgery-row {
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.add-record-row {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 0.5rem;
+}
+
+.add-record-row label {
+  min-width: 120px;
+}
+
+.add-record-upload-row {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.add-record-submit-btn {
+  font-size: 0.98rem;
+  padding: 0.6rem 1.5rem;
+  background: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s;
+  margin-top: 0.5rem;
+}
+
+.add-record-submit-btn:hover {
+  background: #217dbb;
+}
+
+.add-record-error {
+  color: red;
+  margin-top: 0.5rem;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.toggle-btn {
+  font-size: 1.2rem;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #3498db;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.section-body {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding-left: 0.5rem;
+  border-left: 2px solid #ffffff20;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .add-record-form {
+    max-width: 98vw;
+    padding: 1rem 0.5rem;
+  }
+  .add-record-row label {
+    min-width: 80px;
+    font-size: 0.95rem;
+  }
+}
