@@ -1,12 +1,53 @@
-# React + Vite
+🏥 MediVault – Digital Medical Ledger
+📌 Abstract
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+MediVault is a secure digital medical record system built using the MERN stack.
+It allows patients to store, manage, and access their health records digitally, while doctors and hospitals can update treatments, prescriptions, and diagnoses in a structured format.
 
-Currently, two official plugins are available:
+⚡ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Add and manage personal health records
 
-## Expanding the ESLint configuration
+Store illness/complaint details, diagnosis, prescriptions, and surgery info
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Maintain doctor and hospital details
+
+Upload and access prescriptions / medical reports (PDFs or images)
+
+Simple and intuitive React-based frontend with Vite
+
+Secure storage and retrieval via backend APIs
+
+🛠️ Tech Stack
+
+Frontend: React + Vite
+
+Backend: Node.js + Express.js
+
+Database: MongoDB
+
+Styling: CSS / Tailwind (optional for enhancements)
+
+🎯 Expected Outcome
+
+A unified platform to manage all medical history records.
+
+Patients can maintain a complete personal health ledger.
+
+Easy record retrieval for doctors/hospitals, improving efficiency.
+
+🚀 Getting Started
+1. Clone the Repository
+git clone https://github.com/your-username/medivault.git
+cd medivault
+
+2. Install Dependencies
+npm install
+
+3. Run Frontend (React + Vite)
+npm run dev
+
+4. Run Backend (Express + MongoDB)
+cd backend
+npm install
+npm start
