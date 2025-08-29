@@ -1,0 +1,176 @@
+/* Replace this */
+.home-main {
+  /* width: 100vw; */     /* remove */
+  width: 100%;            /* add */
+  min-height: calc(100vh - 120px);
+  background: #f0f4f8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5rem;
+  padding-bottom: 3rem;
+  /* Optional safeguard if any child still overflows horizontally */
+  /* overflow-x: hidden; */
+}
+
+/* Contain decorative curves so they can't bleed outside */
+.home-hero {
+  width: 99vw;
+  background: linear-gradient(135deg, #3498db 0%, #2ecc71 100%);
+  color: #fff;
+  padding: 5rem 1rem 6rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border-radius: 0 0 50% 50% / 0 0 15% 15%;
+  overflow: hidden; /* add to ensure curved edges don't cause overflow */
+}
+
+.home-hero-text {
+  max-width: 700px;
+  margin-bottom: 3rem;
+}
+
+.home-hero-text h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.home-hero-text p {
+  font-size: 1.3rem;
+  margin-bottom: 0;
+  line-height: 1.5;
+}
+
+.home-hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  justify-content: center;
+}
+
+.home-hero-cta a {
+  display: inline-block;
+  padding: 0.9rem 2rem;
+  font-weight: 600;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background: #fff;
+  color: #3498db;
+}
+
+.btn-primary:hover {
+  background: #ecf0f1;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* Features */
+.home-features {
+  width: 90%;
+  max-width: 1000px;
+  text-align: center;
+}
+
+.home-features h2 {
+  font-size: 2rem;
+  margin-bottom: 2.5rem;
+  color: #2c3e50;
+}
+
+.feature-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.feature-card {
+  background: #fff;
+  padding: 2rem 1.5rem;
+  border-radius: 14px;
+  width: 260px;
+  min-height: 180px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.feature-card h3 {
+  color: #3498db;
+  margin-bottom: 0.8rem;
+}
+
+.feature-card p {
+  color: #5b6b7a;
+  font-size: 1rem;
+}
+
+/* Testimonial */
+.home-testimonial {
+  width: 90%;
+  max-width: 700px;
+  background: #fff;
+  padding: 2.5rem 2rem;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+  text-align: center;
+}
+
+.home-testimonial h2 {
+  margin-bottom: 1.2rem;
+  color: #3498db;
+}
+
+.home-testimonial p {
+  font-style: italic;
+  color: #34495e;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.home-testimonial span {
+  font-weight: 600;
+  color: #2c3e50;
+  display: block;
+  margin-top: 0.5rem;
+}
+
+@media(max-width: 900px) {
+  .home-hero-text h1 {
+    font-size: 2.4rem;
+  }
+  .home-hero-text p {
+    font-size: 1.2rem;
+  }
+}
+
+@media(max-width: 700px) {
+  .feature-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}

@@ -1,0 +1,4 @@
+.profile-section { max-width: 720px; margin-inline: auto; }
+.profile-card { background:#fff; border-radius:14px; box-shadow:0 2px 12px rgba(16,24,40,0.06); padding:20px; text-align:center; }
+.profile-title { margin-bottom: 12px; color: var(--brand); font-size: 1.3rem; font-weight: 800; }
+.profile-details p { color: var(--text); font-size: 1.06rem; margin: 8px 0; }

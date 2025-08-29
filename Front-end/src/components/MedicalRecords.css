@@ -1,25 +1,6 @@
-.records {
-  width: 30vw !important;
-  max-width: 500px;
-  min-width: 260px;
-  margin: 2rem auto;
-  background: #fff;
-  border-radius: 12px;
-  box-shadow: 0 2px 12px rgba(44,62,80,0.06);
-  padding: 2rem 1.5rem;
-}
-
+.records { max-width: 720px; margin-inline: auto; }
 .record-card {
-  background: #f7f9fb;
-  border-radius: 10px;
-  box-shadow: 0 1px 6px rgba(44,62,80,0.04);
-  padding: 1.2rem 1rem;
-  margin-bottom: 1.2rem;
+  background: #fff; border-radius: 12px; box-shadow: 0 1px 10px rgba(16,24,40,0.06);
+  padding: 16px; margin-bottom: 14px;
 }
-
-.record-card h4 {
-  margin: 0 0 0.5rem 0;
-  font-size: 1.1rem;
-  color: #3498db;
-}
-  
+.record-card h4 { margin: 0 0 6px 0; color: var(--brand); }

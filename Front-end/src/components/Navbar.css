@@ -1,38 +1,20 @@
 .navbar {
+  position: sticky; top: 0; z-index: 50;
   background: #fff;
-  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.04);
-  padding: 1.2rem 2rem;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  position: sticky;
-  top: 0;
-  z-index: 10;
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 4px 16px rgba(16,24,40,0.04);
 }
-
-.navbar h2 {
-  font-weight: 700;
-  letter-spacing: 1px;
-  color: #3498db;
-  margin: 0;
+.navbar-inner { display:flex; align-items:center; justify-content:space-between; padding: 14px 0; gap: 12px; }
+.brand { font-weight: 900; color: var(--brand); letter-spacing: .5px; font-size: 1.3rem; }
+.nav-links { display:flex; gap: 10px; flex-wrap: wrap; }
+.nav-link {
+  text-decoration: none; padding: 8px 10px; border-radius: 8px; font-weight: 600;
+  color: var(--text);
 }
-
-.navbar div {
-  display: flex;
-  gap: 1.5rem;
-}
-
-.navbar a {
-  color: #23272f;
-  text-decoration: none;
-  font-weight: 500;
-  font-size: 1rem;
-  padding: 0.25rem 0.5rem;
-  border-radius: 4px;
-  transition: background 0.15s, color 0.15s;
-}
-
-.navbar a:hover {
-  background: #eaf4fb;
-  color: #3498db;
+.nav-link.active { background: color-mix(in oklab, var(--brand), white 90%); color: var(--brand); }
+.nav-auth { margin-left: auto; }
+.auth-btn { composes: btn from global; }
+@media (max-width: 640px) {
+  .navbar-inner { flex-wrap: wrap; }
+  .nav-auth { width: 100%; display:flex; justify-content: flex-end; }
 }

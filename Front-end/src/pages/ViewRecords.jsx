@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from 'react';
 import './ViewRecords.css';
+import RecordDetails from '../components/RecordDetails';
+import ErrorMessage from '../components/ErrorMessage';
 
-// Temporary JSON data for demonstration
 const tempRecords = [
   {
     id: 1,
@@ -47,7 +48,6 @@ const tempRecords = [
     hospitalCountry: "CountryZ",
     prescription: "prescription2.pdf"
   }
-  // ...add more records as needed...
 ];
 
 export default function ViewRecords() {
@@ -56,64 +56,29 @@ export default function ViewRecords() {
   const [error, setError] = useState(null);
 
   useEffect(() => {
-    // Simulate async fetch with temp JSON
-    setTimeout(() => {
-      setRecords(tempRecords);
-      setLoading(false);
-    }, 1000);
+    const t = setTimeout(() => {
+      try { setRecords(tempRecords); setLoading(false); }
+      catch { setError('Failed to load records.'); setLoading(false); }
+    }, 600);
+    return () => clearTimeout(t);
   }, []);
 
-  if (loading) return <div>Loading records...</div>;
-  if (error) return <div>Error: {error}</div>;
+  if (loading) return <div className="container" style={{padding:'20px 0'}}>Loading records...</div>;
 
   return (
     <section className="view-records-section">
-      <div className="view-records-container">
+      <div className="container">
         <h2 className="view-records-title">Medical Records</h2>
-        <ul className="view-records-list">
-          {records.map(record => (
-            <li key={record.id} className="view-records-item">
-              <div className="view-records-date">{record.date}</div>
-              <div className="view-records-group">
-                <h4 className="view-records-subheading">🩺 Illness & Treatment Details</h4>
-                <div><b>Illness / Complaint:</b> {record.illness}</div>
-                <div><b>Diagnosis:</b> {record.diagnosis}</div>
-                <div><b>Prescribed Medicine:</b> {record.prescribedMedicine}</div>
-                <div>
-                  <b>Bed Rest:</b> {record.bedRest}
-                  {record.bedRest === "Yes" && record.bedRestDuration ? ` (${record.bedRestDuration})` : ""}
-                </div>
-                <div><b>Recovery Time:</b> {record.recoveryTime}</div>
-                <div>
-                  <b>Surgery:</b> {record.surgery}
-                  {record.surgery === "Yes" && record.surgeryDetails ? ` (${record.surgeryDetails})` : ""}
-                </div>
-              </div>
-              <div className="view-records-group">
-                <h4 className="view-records-subheading">👨‍⚕️ Doctor Information</h4>
-                <div><b>Name:</b> {record.doctorName}</div>
-                <div><b>Specialization:</b> {record.specialization}</div>
-                <div><b>Registration No.:</b> {record.registrationNo}</div>
-                <div><b>Contact:</b> {record.doctorContact}</div>
-              </div>
-              <div className="view-records-group">
-                <h4 className="view-records-subheading">🏥 Hospital Information</h4>
-                <div><b>Name:</b> {record.hospitalName}</div>
-                <div><b>Address:</b> {record.hospitalAddress}</div>
-                <div><b>City:</b> {record.hospitalCity}</div>
-                <div><b>State:</b> {record.hospitalState}</div>
-                <div><b>Country:</b> {record.hospitalCountry}</div>
-              </div>
-              <div className="view-records-group">
-                <b>Prescription / Medical Report:</b>
-                {record.prescription
-                  ? <a href={`/${record.prescription}`} target="_blank" rel="noopener noreferrer">View File</a>
-                  : <span>Not uploaded</span>
-                }
-              </div>
-            </li>
-          ))}
-        </ul>
+        <ErrorMessage error={error} />
+        {records.length === 0 && !error ? (
+          <div className="view-records-empty">No records found.</div>
+        ) : (
+          <ul className="view-records-list">
+            {records.map(record => (
+              <RecordDetails key={record.id} record={record} />
+            ))}
+          </ul>
+        )}
       </div>
     </section>
   );

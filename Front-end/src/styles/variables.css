@@ -1,0 +1,37 @@
+:root{
+  /* Colors */
+  --brand: #2266d0;
+  --brand-600: #1b56b5;
+  --bg: #f4f7fb;
+  --surface: #ffffff;
+  --muted: #6b7280;
+  --text: #111827;
+  --danger: #d64545;
+
+  /* UI */
+  --radius: 12px;
+  --card-radius: 14px;
+  --glass: rgba(255,255,255,0.7);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 6px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 6px 24px rgba(15, 23, 42, 0.10);
+
+  /* Spacing */
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 18px;
+  --space-lg: 28px;
+
+  /* Type scale */
+  --fs-xxl: clamp(28px, 4.8vw, 44px);
+  --fs-xl: clamp(20px, 2.8vw, 28px);
+  --fs-lg: 18px;
+  --fs-md: 15px;
+  --fs-sm: 13px;
+
+  /* Transitions */
+  --ease: cubic-bezier(.2,.9,.3,1);
+  --fast: 160ms;
+}

@@ -7,27 +7,21 @@ function MedicalRecords() {
   const [error, setError] = useState(null);
 
   useEffect(() => {
-    fetch('/api/records') // Change to your backend endpoint
+    fetch('/api/records')
       .then(res => {
         if (!res.ok) throw new Error('Failed to fetch');
         return res.json();
       })
-      .then(data => {
-        setRecords(data);
-        setLoading(false);
-      })
-      .catch(err => {
-        setError(err.message);
-        setLoading(false);
-      });
+      .then(data => { setRecords(data); setLoading(false); })
+      .catch(err => { setError(err.message); setLoading(false); });
   }, []);
 
   if (loading) return <div>Loading records...</div>;
-  if (error) return <div>Error: {error}</div>;
+  if (error) return <div className="error-message">Error: {error}</div>;
 
   return (
     <section className="records">
-      <h3 style={{ textAlign: 'center', marginBottom: '1.5rem' }}>My Medical Records</h3>
+      <h3 className="section-title">My Medical Records</h3>
       {records.map(record => (
         <div key={record.id} className="record-card">
           <h4>{record.patientName}</h4>

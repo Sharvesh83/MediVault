@@ -1,14 +1,28 @@
-import React from "react";
+import React from 'react';
+import './About.css';
 
-function About() {
+export default function About() {
   return (
-    <section className="records">
-      <h2 style={{ textAlign: 'center', marginBottom: '1.5rem' }}>About MediVault</h2>
-      <p style={{ color: '#5b6b7a', fontSize: '1.1rem' }}>
-        MediVault is a secure platform for storing and managing your lifetime medical history digitally.
-      </p>
+    <section className="about-section">
+      <div className="about-header">
+        <h1>About MediVault</h1>
+        <p>We provide a trusted digital home for your medical history.</p>
+      </div>
+
+      <div className="about-content">
+        <div className="about-point">
+          <h3>Our Mission</h3>
+          <p>To make your medical records secure, organized, and accessible whenever you need them.</p>
+        </div>
+        <div className="about-point">
+          <h3>Our Vision</h3>
+          <p>Empowering patients and healthcare providers through seamless digital health management.</p>
+        </div>
+        <div className="about-point">
+          <h3>Our Values</h3>
+          <p>Privacy, reliability, and ease of use are at the core of everything we do.</p>
+        </div>
+      </div>
     </section>
   );
 }
-
-export default About;
